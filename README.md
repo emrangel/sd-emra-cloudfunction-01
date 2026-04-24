@@ -87,3 +87,6 @@ gcloud functions logs read web-users-pipeline --gen2 --region=us-central1
 
 ---
 **Nota:** Asegúrate de actualizar las constantes `PROJECT_ID` y `BUCKET_NAME` en `main.py` antes del despliegue para que coincidan con tu entorno.
+
+
+git remote add origin git@github-personal:emrangel/sd-emra-cloudfunction-01.git
